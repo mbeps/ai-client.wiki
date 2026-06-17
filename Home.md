@@ -1,5 +1,5 @@
 # Project Overview
-Next.js 16 AI chat client using Better Auth. UI features branching message trees, Mermaid diagrams, and KaTeX. Real AI responses stream via OpenRouter/Vercel AI SDK, aiding reasoning tokens, files, and MCP servers.
+Next.js 16 AI chat client using Better Auth. UI features branching message trees, Mermaid diagrams, and KaTeX. Real AI responses stream via any OpenAI-compatible AI provider/Vercel AI SDK, with support for reasoning tokens, files, and MCP servers.
 
 # Features
 - Chat UI with branching (editing creates siblings).
@@ -158,7 +158,7 @@ PostgreSQL/Drizzle. Schemas in `drizzle/schemas/`. Types derived via `InferSelec
 App Router: `(main)/` (Auth-guarded/Sidebar), `auth/` (Public), `api/auth/` (Better Auth).
 
 ## Data Flow
-`Browser -> App Router -> Server Actions/API -> DB (Drizzle) / S3 (MinIO) / AI (OpenRouter)`.
+`Browser -> App Router -> Server Actions/API -> DB (Drizzle) / S3 (MinIO) / AI (User's Selected Provider)`.
 
 ## Key Decisions
 - **Zustand + PG**: Optimistic UI with reliable persistence.
